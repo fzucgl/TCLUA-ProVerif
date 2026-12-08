@@ -4,7 +4,7 @@ This repository provides the official [ProVerif](https://proverif.inria.fr/) mod
 
 It accompanies the manuscript:
 
-> Guiliang Chen, Jie Huang, Jingli Huang, and Shangkun Liu, “TCLUA: Trust-Coupled Lightweight User Authentication and Key Agreement for Industrial Human-Cyber-Physical Systems,” IEEE Internet of Things Journal.
+> Guiliang Chen, Jie Huang, Jingli Huang, and Chenjian Shi, “TCLUA: Trust-Coupled Lightweight User Authentication and Key Agreement for Industrial Human-Cyber-Physical Systems,” IEEE Internet of Things Journal.
 
 ## File
 
